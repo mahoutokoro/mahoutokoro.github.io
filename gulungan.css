@@ -76,6 +76,9 @@ h1,h2,h3,h4{font-weight:600;font-family:var(--judul);font-variant-numeric:lining
 .temaP button{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:center;width:100%;min-height:44px;padding:4px 20px;text-align:left;font:600 1.06rem/1.15 var(--judul);color:var(--tinta)}.temaP button svg{width:22px;height:22px;fill:none;stroke:#8a5f3d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.temaP button small{display:block;font:500 .92rem/1.15 var(--anggun);color:#5b4334}.temaP button:hover,.temaP button[aria-checked=true]{color:var(--merah);background:#7c06030f}.temaP button[aria-checked=true] svg{stroke:var(--merah)}
 @media(max-width:1023px){.deretI{margin-left:0;padding-left:0;background:none}.ikonA{width:40px}}@media(max-width:699px){.ikonA{width:37px}.ikonA svg{width:22px;height:22px}.temaP{position:fixed;right:18px;top:var(--tp);width:min(284px,calc(100vw - 36px))}.pintuMenu{width:40px}}
 @media(max-width:359px){.merek b{display:none}}
+/* laptop kecil dan tablet mendatar: menunya dirapatkan supaya tidak menabrak nama sekolah */
+@media(min-width:1024px) and (max-width:1279px){.atas{gap:8px}.menu button,.menu a{font-size:1rem;letter-spacing:.03em;padding:0 10px;gap:6px}.ikonA{width:38px}.deretI{margin-left:2px;padding-left:6px}}
+@media(min-width:1024px) and (max-width:1099px){.merek b{display:none}}
 
 /* ---- kaki halaman: satu ikon, satu baris hak cipta, satu baris kredit ---- */
 .kakiIsi{text-align:center;color:#a98a70;font:600 .74rem/1.8 var(--judul);letter-spacing:.14em;text-transform:uppercase}
