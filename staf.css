@@ -1,0 +1,77 @@
+/* Faculty/Staff: dinding lak dengan gulungan gantung (kakejiku). Dipakai bersama acuan.css. */
+:root{--gw:max(158px,calc(clamp(158px,14.9vw,214px)*var(--ukG,1)));--gs:clamp(20px,2.85vw,42px)}
+.fakultas{background:radial-gradient(62vw 620px at 50% 330px,#6b2a1a77,transparent 72%),radial-gradient(70vw 520px at 50% 1500px,#4a201655,transparent 72%),radial-gradient(70vw 520px at 50% 2900px,#4a201655,transparent 72%),linear-gradient(#0b090acc,#140d0bcc 30%,#0d0908cc),url(img/lak.webp) 0 0/512px,var(--lak);color:var(--emas2)}
+.fakultas .atas{background:url(img/lak.webp) 0 0/512px,#0b090a;padding:0 max(24px,calc((100vw - 1240px)/2))}
+.fakultas .lembaran{width:auto;background:none;box-shadow:none;padding-top:calc(var(--tp) + 14px)}.fakultas .lembaran:before,.fakultas .lembaran:after{display:none}
+.relA{position:fixed;z-index:19;left:0;right:0;top:var(--tp);height:14px;background:linear-gradient(180deg,#5b3b25,#f1d9bb 24%,#a87650 46%,#4a2f1e);box-shadow:0 8px 20px #000a}
+.fakultas .badanF{padding:0 24px clamp(60px,9vh,110px)}
+.fakultas :focus-visible{outline-color:var(--emas2)}
+.fakultas .kakiBawah{background:none}
+
+/* pimpinan. Letaknya diatur dari ruang developer: data-p (gulungan: tengah, kiri, kanan) dan data-j (judul: samping, atas) */
+.pimpinan{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"j g d";gap:clamp(40px,6.4vw,104px);max-width:1320px;margin:0 auto;align-items:center}
+.pimpinan .kiri{grid-area:j;text-align:right;--ph:100%}.pimpinan .utama{grid-area:g}.pimpinan .kanan{grid-area:d}.pimpinan .barisI{margin:0 auto}
+.pimpinan .utama{--gw:calc(clamp(250px,24vw,344px)*var(--ukG,1));--kf:calc(var(--gw)*.121);--nf:calc(var(--gw)*.094);--gs:0px}
+.pimpinan h1{display:inline-block;font-size:clamp(3.2rem,6vw,5.6rem);line-height:.94;padding-bottom:.1em}.pimpinan .kiri:after{content:"";display:block;height:12px;margin-top:.5rem;background:var(--hias) var(--ph) 50%/17rem 12px no-repeat}
+[data-lp=kiri] .pimpinan{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"g j" "g d";gap:26px clamp(50px,7vw,120px);max-width:1080px}[data-lp=kanan] .pimpinan{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"j g" "d g";gap:26px clamp(50px,7vw,120px);max-width:1080px}
+[data-lp=kiri] .pimpinan .kiri,[data-lp=kanan] .pimpinan .kiri{align-self:end}[data-lp=kiri] .pimpinan .kanan,[data-lp=kanan] .pimpinan .kanan{align-self:start}[data-lp=kiri] .pimpinan .kiri{text-align:left;--ph:0%}[data-lp=kanan] .pimpinan .isiSamping{width:max-content;margin-left:auto}[data-lp=kanan] .fakultas .isiSamping a{flex-direction:row-reverse}
+[data-lj=atas] .pimpinan{grid-template-areas:"j j j" ". g d";row-gap:10px}[data-lj=atas][data-lp=kiri] .pimpinan{grid-template-areas:"j j" "g d"}[data-lj=atas][data-lp=kanan] .pimpinan{grid-template-areas:"j j" "d g"}[data-lj=atas] .pimpinan .kiri{text-align:center;--ph:50%;padding-top:34px}[data-lj=atas] .pimpinan h1 br{display:none}[data-lj=atas] .pimpinan .kanan{align-self:center}
+[data-lsembunyi~=daftar] .pimpinan .kanan{visibility:hidden}[data-lsembunyi~=daftar][data-lj=samping]:not([data-lp=tengah]) .pimpinan .kiri{align-self:center;grid-row:1/3}[data-lsembunyi~=daftar]:not([data-lp=tengah]) .pimpinan .kanan{display:none}
+[data-lsembunyi~=lahir] .gk .dt span:first-child,[data-lsembunyi~=lahir] .gk .dt i,[data-lsembunyi~=id] .gk .dt span:last-child,[data-lsembunyi~=id] .gk .dt i,[data-lsembunyi~=x] .gk .xa,[data-lsembunyi~=cap] .gk .cap,[data-lsembunyi~=kanji] .gk .kj{display:none}
+.fakultas .isiSamping{position:static;max-height:none;overflow:visible;padding:0;margin:0}
+.fakultas .isiSamping a{align-items:center;gap:14px;padding:0;min-height:42px;border:0;font-size:1.2rem;line-height:1.2;color:#c3a488;transition:color .25s}.fakultas .isiSamping a b{display:none}
+.fakultas .isiSamping a:before{content:"";width:24px;height:1px;background:#8d6242;transition:width .35s,background .25s;flex:none}.fakultas .isiSamping a:hover,.fakultas .isiSamping a.di{color:var(--kilau);padding:0;box-shadow:none}.fakultas .isiSamping a:hover:before,.fakultas .isiSamping a.di:before{width:48px;background:#e3bd92}
+/* kelompok */
+.klp{--kb:var(--kA,var(--k));margin:clamp(50px,7vh,74px) auto 0!important;max-width:calc(var(--kb)*var(--gw) + var(--kb)*var(--gs) + 1px)}[data-lg=kiri] .klp{margin-left:var(--tp,clamp(0px,4vw,70px))!important}[data-lg=kanan] .klp{margin-right:var(--tp,clamp(0px,4vw,70px))!important}[data-lg=kiri] .duaKlp{padding-left:var(--tp,clamp(0px,4vw,70px))}[data-lg=kanan] .duaKlp{padding-right:var(--tp,clamp(0px,4vw,70px))}[data-lg=kiri] .baris{justify-content:flex-start}[data-lg=kanan] .baris{justify-content:flex-end}[data-lg=kiri] .klp>h2:before,[data-lg=kanan] .klp>h2:after{display:none}[data-lg=kiri] .duaKlp{justify-content:flex-start}[data-lg=kanan] .duaKlp{justify-content:flex-end}
+.klp>h2{display:flex;align-items:center;justify-content:center;gap:20px;font-size:clamp(1.6rem,2.5vw,2.15rem);line-height:1.1;margin-bottom:20px;white-space:nowrap}.klp>h2:before,.klp>h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#b98a63)}.klp>h2:after{transform:scaleX(-1)}
+.duaKlp{display:flex;flex-wrap:wrap;justify-content:center;gap:0 var(--gs)}.duaKlp .klp{margin-left:0!important;margin-right:0!important}
+.baris{display:flex;flex-wrap:wrap;justify-content:center;gap:46px 0;padding-top:9px}
+.barisI{position:relative;width:calc(var(--gw) + var(--gs));padding:0 calc(var(--gs)/2)}
+.klp .barisI:before{content:"";position:absolute;left:-.5px;right:-.5px;top:-9px;height:9px;background:linear-gradient(180deg,#5b3b25,#f1d9bb 24%,#a87650 46%,#4a2f1e);box-shadow:0 5px 12px #0008;clip-path:inset(0 0 -20px 0)}
+
+/* gulungan gantung */
+.gk{--fh:calc(var(--gw)*.99);position:relative;width:var(--gw);transform-origin:50% 0}
+.pimpinan .gk{--fh:calc(var(--gw)*1.067)}
+.gk .tali{display:block;width:62%;height:34px;margin:0 auto -1px}
+.gk .btg{position:relative;z-index:1;height:9px;margin:0 -7px;border-radius:2px;background:linear-gradient(180deg,#4b3a33,#120d0c 40%,#000 70%,#2b1c17)}.gk .btg:before,.gk .btg:after{content:"";position:absolute;top:-1px;bottom:-1px;width:9px;border-radius:2px;background:linear-gradient(180deg,#5b3b25,#f6e3c9 28%,#c4926a 50%,#5d3c26)}.gk .btg:before{left:-6px}.gk .btg:after{right:-6px}
+.gk .bw{height:15px;margin:0 -9px;border-radius:4px;box-shadow:0 20px 26px -6px #000d}.gk .bw:before,.gk .bw:after{width:13px;border-radius:4px}
+.gk .kain{padding:30px 5.2% 34px;background:linear-gradient(90deg,#0009,#0000 9% 91%,#0009),linear-gradient(var(--kain,#5c0a08),color-mix(in srgb,var(--kain,#5c0a08),#000 22%)),url(img/shippo.webp) 50% 0/calc(var(--gw)/3.5);background-blend-mode:normal,lighten,normal}
+.gk .ichi{height:8px;background:linear-gradient(90deg,#8d6242,#f1d9bb 30%,#b98a63 55%,#f6e3c9 80%,#8d6242)}
+.gk .kts{position:relative;isolation:isolate;overflow:hidden;text-align:center;color:var(--tinta);padding-bottom:13px;background:var(--lembar) 40% 20%/420px;box-shadow:inset 0 0 26px #7a542c55}
+.gk .ft{position:relative;height:var(--fh);overflow:hidden;background:radial-gradient(90% 70% at 50% 34%,color-mix(in srgb,var(--latarF,#d8c5a0),#fff 26%),var(--latarF,#d8c5a0));-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}.gk .ft:not(.potong) img{-webkit-mask:none;mask:none}.gk .kts .ft.potong img{position:absolute;height:auto;max-width:none;object-fit:fill;mix-blend-mode:normal;-webkit-mask:none;mask:none;filter:drop-shadow(0 2px 7px #3a1d0a3d)}
+.gk .kts img{width:100%;height:var(--fh);object-fit:cover;object-position:50% 14%;mix-blend-mode:multiply;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.gk .kj{position:absolute;right:4.6%;top:11px;writing-mode:vertical-rl;font:400 var(--kf,calc(var(--gw)*.107))/1.04 var(--kuas);letter-spacing:.02em}
+.gk .cap{position:absolute;left:5.6%;top:calc(var(--fh) - 34px);width:27px;height:27px;display:grid;place-items:center;writing-mode:vertical-rl;font:400 11px/1.02 var(--kuas);color:#fbe9d2;background:#a3140c;border-radius:2px;opacity:.93;box-shadow:inset 0 0 0 1.5px #a3140c,inset 0 0 0 2.2px #fbe9d2aa}
+.gk h3{font-size:var(--nf,calc(var(--gw)*.0955));line-height:1.08;margin-top:6px;white-space:nowrap}
+.gk .jb{font:600 clamp(.82rem,.98vw,.92rem)/1.22 var(--anggun);font-variant-numeric:lining-nums;color:var(--merah);margin:3px 10px 0;min-height:3.7em;display:grid;place-content:center;text-wrap:balance;letter-spacing:.015em}
+.gk .dt{font-size:clamp(.66rem,.76vw,.72rem);line-height:1.5;color:#5b4334;margin-top:6px}.gk .dt span{white-space:nowrap}
+.gk .xa a{display:inline-flex;align-items:center;min-height:32px;margin-bottom:-8px;padding:0 8px;font:600 .88rem/1 var(--anggun);color:var(--merah);text-decoration:none}.gk .xa a:hover{text-decoration:underline}
+.pimpinan .gk .jb{font-size:1.1rem;min-height:2em}.pimpinan .gk .dt{font-size:.8rem}.pimpinan .gk .cap{width:33px;height:33px;font-size:13.5px;top:calc(var(--fh) - 40px)}
+/* terurai saat terlihat */
+/* Kain dipotong dari bawah lalu dibuka bersama batangnya. Kedua keadaannya harus inset(), sebab inset ke none tidak bisa dianimasikan. */
+.js .gk{--lama:1.7s;--laju:cubic-bezier(.45,.04,.18,1)}.js .gk .kain{clip-path:inset(0 0 0 0);transition:clip-path var(--lama) var(--laju) var(--jd,0s)}.js .gk .bw{transition:transform var(--lama) var(--laju) var(--jd,0s)}
+/* sisa kain yang masih tergulung di batang: tebal di awal, habis saat terbuka penuh */
+.gk .bw i{position:absolute;left:9px;right:9px;bottom:7px;height:calc(var(--gw)*.17);transform-origin:50% 100%;transform:scaleY(0);border-radius:4px;background:linear-gradient(180deg,#000a,#fff3 24%,#0000 50%,#000c),linear-gradient(var(--kain,#5c0a08),color-mix(in srgb,var(--kain,#5c0a08),#000 22%)),url(img/shippo.webp) 50% 0/calc(var(--gw)/3.5);background-blend-mode:normal,lighten,normal;box-shadow:0 12px 18px -4px #000c}.js .gk .bw i{transition:transform var(--lama) var(--laju) var(--jd,0s)}.js .gk:not(.ada) .bw i{transform:scaleY(1)}
+.js .gk:not(.ada) .kain{clip-path:inset(0 0 100% 0)}.js .gk:not(.ada) .bw{transform:translateY(calc(var(--h,400px)*-1 + var(--gw)*.14))}
+@media(hover:hover){.gk.ada:hover{animation:ayun 2.6s ease-in-out infinite}}@keyframes ayun{0%,100%{transform:none}25%{transform:rotate(.55deg)}75%{transform:rotate(-.55deg)}}
+/* jabatan kosong: gulungan yang sama panjang, bergambar lambang sekolah */
+.gk .lambangK{height:var(--fh);display:grid;place-items:center}.gk .lambangK img{width:54%;height:auto;opacity:.16;filter:grayscale(1) contrast(1.3);mix-blend-mode:multiply;-webkit-mask:none;mask:none;object-fit:contain}.gk.kosong h3{font:italic 600 calc(var(--gw)*.09)/1.2 var(--anggun);color:#5b4334}
+.gk .xa{min-height:32px}
+.klp .kts{min-height:var(--tk,0)}
+@media(max-width:1023px){.pimpinan.pimpinan{display:block;text-align:center}.pimpinan .kiri.kiri{text-align:center;--ph:50%;padding:30px 0 6px}.pimpinan h1 br{display:none}.pimpinan h1{font-size:clamp(2.6rem,7.4vw,3.8rem)}.pimpinan .kiri:after{margin-top:.1rem}.pimpinan .utama{--gw:calc(286px*var(--ukG,1))}.pimpinan .kanan.kanan{display:none}[data-lp=kiri] .pimpinan .barisI{margin:0 auto 0 clamp(16px,6vw,60px)}[data-lp=kanan] .pimpinan .barisI{margin:0 clamp(16px,6vw,60px) 0 auto}
+:root{--gw:max(158px,calc(clamp(158px,22vw,196px)*var(--ukG,1)));--gs:28px}.klp{--kb:3}}
+@media(max-width:699px){
+.fakultas{background:url(img/lak.webp) 0 0/512px,var(--lak)}.fakultas .atas{padding:0 23px}
+.relA{display:none}.fakultas .lembaran{padding-top:var(--tp);background:radial-gradient(120vw 420px at 50% 280px,#3a1c1a,transparent 78%),radial-gradient(120vw 600px at 50% 1500px,#3a1c1a99,transparent 78%),radial-gradient(120vw 600px at 50% 3200px,#3a1c1a99,transparent 78%),#0f0a0b}
+.fakultas .badanF{padding:0 0 40px}
+:root{--gw:min(calc(38.2vw*var(--ukG,1)),41vw,190px);--gs:min(6.6vw,30px)}[data-lhpk="1"]{--gw:min(calc(62vw*var(--ukG,1)),76vw,300px)}
+.pimpinan .kiri{padding:18px 0 4px}.pimpinan h1{font-size:2.3rem;line-height:1.05}.pimpinan .kiri:after{background-size:14rem 12px}
+.pimpinan .utama{--gw:min(calc(50vw*var(--ukG,1)),74vw,300px);--gs:0px}
+.klp{margin:34px auto 0!important;--kb:2;--tp:16px}.duaKlp{--tp:0px}[data-lhpk="2"] .klp.klp.klp{margin-left:auto!important;margin-right:auto!important}[data-lhpk="1"] .klp{--kb:1}.klp>h2{font-size:1.36rem;gap:12px;margin:0 14px 14px}.baris{gap:28px 0;padding-top:7px}.klp .barisI:before{top:-7px;height:7px}
+.gk .tali,.gk .btg{height:7px;margin:0 -5px}.gk .btg:before,.gk .btg:after{width:7px}.gk .bw{height:12px;margin:0 -7px}.gk .bw:before,.gk .bw:after{width:10px}
+.gk .kain{padding:20px 6% 22px;background-size:auto,auto,120px}.gk .ichi{height:6px}.gk .kts{padding-bottom:9px}
+.gk .cap{width:23px;height:23px;font-size:9.4px;top:calc(var(--fh) - 28px)}.gk h3{font-size:calc(var(--gw)*.0985);margin-top:5px}.gk .jb{font-size:.8rem;line-height:1.16;margin:2px 5px 0;min-height:4.7em}.gk .dt{font-size:.63rem;margin-top:5px;line-height:1.45}.gk .dt i{display:none}.gk .dt span{display:block}.gk .xa a{font-size:.8rem;padding:0 2px}
+.pimpinan .gk h3{font-size:1.22rem}.pimpinan .gk .jb{font-size:.94rem}.pimpinan .gk .dt{font-size:.7rem}.pimpinan .gk .cap{width:27px;height:27px;font-size:11px;top:calc(var(--fh) - 33px)}
+
+}
+@media(prefers-reduced-motion:reduce){.js .gk .kain{clip-path:none!important}.js .gk .bw{transform:none!important}}

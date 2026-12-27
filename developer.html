@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ruang Developer | Mahoutokoro JP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b090a">
+<link rel="icon" type="image/webp" href="img/umum/ikon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Cormorant+SC:wght@600;700&amp;family=Shippori+Mincho:wght@500;700&amp;family=Yuji+Boku&amp;display=swap">
+<link rel="stylesheet" href="gulungan.css">
+<link rel="stylesheet" href="developer.css">
+</head>
+<body class="dev lakmeja">
+<main id="masuk">
+<form class="slipMasuk" autocomplete="off">
+<img src="img/umum/logo-k.webp" alt="" width="120" height="121">
+<h1>Ruang Developer</h1>
+<label for="sandi">Kata sandi</label>
+<div class="isianSandi"><input id="sandi" type="password" autocomplete="current-password" required><button type="button" class="lihatSandi" aria-label="Tampilkan sandi" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.9"/></svg></button></div>
+<p class="galat" role="alert"></p>
+<button class="tombol" type="submit">Masuk</button>
+<a href="index.html">Kembali ke website</a>
+</form>
+</main>
+<div id="ruang" hidden>
+<header class="palang">
+<button type="button" class="kembaliD" aria-label="Kembali" title="Kembali"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4.500M10.500 5.500 4 12l6.500 6.500"/></svg><span>Kembali</span></button>
+<button type="button" class="bukaSisi" aria-label="Buka daftar pengaturan" aria-expanded="false"><i></i></button>
+<a class="merek" href="index.html" target="_blank" rel="noopener" title="Buka website"><img src="img/umum/logo-k.webp" alt="" width="120" height="121"><b lang="ja">魔法所</b></a>
+<a class="rumahD" href="index.html" title="Ke beranda website" aria-label="Ke beranda website"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3.400 7.600q10.600 2.800 21.200 0M5.600 12.600h16.800M8.800 8.700 8 24M19.200 8.700 20 24M14 9v3.600"/></svg></a>
+<p class="keadaan" role="status"></p>
+<button type="button" class="tombol terbitkan" disabled>Terbitkan</button>
+</header>
+<nav class="sisi" aria-label="Pengaturan"></nav>
+<section class="lembarD" id="isi" tabindex="-1"></section>
+</div>
+<div class="kabarD" role="status" aria-live="polite"></div>
+<noscript><p style="color:#e8cfb4;text-align:center;padding:40px">Ruang developer membutuhkan JavaScript.</p></noscript>
+<script src="penjaga.js"></script>
+<script src="latar.js"></script>
+<script src="gudang.js"></script>
+<script src="sunting.js"></script>
+<script src="developer.js"></script>
+</body>
+</html>

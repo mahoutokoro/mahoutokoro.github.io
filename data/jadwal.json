@@ -1,0 +1,668 @@
+[
+ {
+  "tingkat": 1,
+  "hari": "Selasa",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545619.webp"
+ },
+ {
+  "tingkat": 1,
+  "hari": "Kamis",
+  "jam": "11:00–13:00",
+  "zona": "(GMT+9)",
+  "judul": "五大元素の魔法",
+  "latin": "GO DAI GENSO NO MAHŌ",
+  "nama": [
+   "SIHIR LIMA ELEMEN UTAMA",
+   "MAGIC OF THE FIVE GREAT ELEMENTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710321337271.webp"
+ },
+ {
+  "tingkat": 1,
+  "hari": "Sabtu",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "課外活動：クィディッチ",
+  "latin": "",
+  "nama": [
+   "EKSTRAKURIKULER QUIDDITCH"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1711286823028.webp"
+ },
+ {
+  "tingkat": 2,
+  "hari": "Senin",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545601.webp"
+ },
+ {
+  "tingkat": 2,
+  "hari": "Rabu",
+  "jam": "11:00–13:00",
+  "zona": "(GMT+9)",
+  "judul": "五大元素の魔法",
+  "latin": "GO DAI GENSO NO MAHŌ",
+  "nama": [
+   "SIHIR LIMA ELEMEN UTAMA",
+   "MAGIC OF THE FIVE GREAT ELEMENTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710321337350.webp"
+ },
+ {
+  "tingkat": 2,
+  "hari": "Jumat",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "課外活動：戦闘",
+  "latin": "",
+  "nama": [
+   "EKSTRAKURIKULER COMBAT"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1711286823082.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Senin",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545607.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Selasa",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "呪文の芸術",
+  "latin": "JUMON NO GEIJUTSU",
+  "nama": [
+   "SENI MANTRA",
+   "ART OF INCANTATIONS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710315799861.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Kamis",
+  "jam": "10:00–12:00",
+  "zona": "(GMT+9)",
+  "judul": "天空の魔法: 運命の航海",
+  "latin": "TENKŪ NO MAHŌ: UNMEI NO KŌKAI",
+  "nama": [
+   "SIHIR LANGIT: NAVIGASI TAKDIR",
+   "CELESTIAL MAGIC: NAVIGATING DESTINY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/1710318936691.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Jumat",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "錬金術革命: 新時代の洞察",
+  "latin": "RENKINJUTSU KAKUMEI: SHIN JIDAI NO DŌSATSU",
+  "nama": [
+   "REVOLUSI ALKIMIA: WAWASAN ERA BARU",
+   "ALCHEMY REVOLUTION: NEW ERA INSIGHTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/4518155e-67b2-490a-bda8-3de45d7fd0fa.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Kamis",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "戦士生存技術",
+  "latin": "SENSHI SEIZON GIJUTSU",
+  "nama": [
+   "SENI PERTAHANAN PRAJURIT",
+   "WARRIOR SURVIVAL ARTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/enhanced-30-edited.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Jumat",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "妖怪学",
+  "latin": "YŌKAIGAKU",
+  "nama": [
+   "ILMU YŌKAI",
+   "YŌKAIOLOGY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/default-generate-a-picture-a-japanese-ma.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Kamis",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "闇の魔術学",
+  "latin": "YAMI NO MAJUTSUGAKU",
+  "nama": [
+   "ILMU SIHIR GELAP",
+   "DARK SORCERY STUDIES"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/1710317277049.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Jumat",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "闇のエネルギー操作",
+  "latin": "YAMI NO ENERUGĪ SŌSA",
+  "nama": [
+   "MANIPULASI ENERGI GELAP",
+   "DARK ENERGY MANIPULATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/2024-03-24-17-05-47.webp"
+ },
+ {
+  "tingkat": 3,
+  "hari": "Sabtu",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "MATA PELAJARAN KHUSUS HARI BERKUNJUNG",
+  "latin": "",
+  "nama": [
+   "[BELUM TERSEDIA]"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei yang Mengikuti Hari Berkunjung",
+  "asrama": "",
+  "gambar": "img/pelajaran/dall-e-2025-02-15-16-47-49-a-magical-japanese-cl.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Senin",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545607.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Rabu",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "呪文の芸術",
+  "latin": "JUMON NO GEIJUTSU",
+  "nama": [
+   "SENI MANTRA",
+   "ART OF INCANTATIONS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710315799861.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Kamis",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "天空の魔法: 運命の航海",
+  "latin": "TENKŪ NO MAHŌ: UNMEI NO KŌKAI",
+  "nama": [
+   "SIHIR LANGIT: NAVIGASI TAKDIR",
+   "CELESTIAL MAGIC: NAVIGATING DESTINY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/1710318936691.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Jumat",
+  "jam": "10:00–12:00",
+  "zona": "(GMT+9)",
+  "judul": "錬金術革命: 新時代の洞察",
+  "latin": "RENKINJUTSU KAKUMEI: SHIN JIDAI NO DŌSATSU",
+  "nama": [
+   "REVOLUSI ALKIMIA: WAWASAN ERA BARU",
+   "ALCHEMY REVOLUTION: NEW ERA INSIGHTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/4518155e-67b2-490a-bda8-3de45d7fd0fa.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Kamis",
+  "jam": "13:00–15:00",
+  "zona": "(GMT+9)",
+  "judul": "戦士生存技術",
+  "latin": "SENSHI SEIZON GIJUTSU",
+  "nama": [
+   "SENI PERTAHANAN PRAJURIT",
+   "WARRIOR SURVIVAL ARTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/enhanced-30-edited.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Jumat",
+  "jam": "12:00–14:00",
+  "zona": "(GMT+9)",
+  "judul": "妖怪学",
+  "latin": "YŌKAIGAKU",
+  "nama": [
+   "ILMU YŌKAI",
+   "YŌKAIOLOGY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/default-generate-a-picture-a-japanese-ma.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Kamis",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "闇の魔術学",
+  "latin": "YAMI NO MAJUTSUGAKU",
+  "nama": [
+   "ILMU SIHIR GELAP",
+   "DARK SORCERY STUDIES"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/1710317277049.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Jumat",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "闇のエネルギー操作",
+  "latin": "YAMI NO ENERUGĪ SŌSA",
+  "nama": [
+   "MANIPULASI ENERGI GELAP",
+   "DARK ENERGY MANIPULATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/2024-03-24-17-05-47.webp"
+ },
+ {
+  "tingkat": 4,
+  "hari": "Sabtu",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "MATA PELAJARAN KHUSUS HARI BERKUNJUNG",
+  "latin": "",
+  "nama": [
+   "[BELUM TERSEDIA]"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei yang Mengikuti Hari Berkunjung",
+  "asrama": "",
+  "gambar": "img/pelajaran/dall-e-2025-02-15-16-47-49-a-magical-japanese-cl.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Senin",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545607.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Selasa",
+  "jam": "11:00–13:00",
+  "zona": "(GMT+9)",
+  "judul": "呪文の芸術",
+  "latin": "JUMON NO GEIJUTSU",
+  "nama": [
+   "SENI MANTRA",
+   "ART OF INCANTATIONS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710315799861.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Rabu",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "魔法創技",
+  "latin": "MAHŌ SŌGI",
+  "nama": [
+   "TEKNOKREASI SIHIR",
+   "MAGICAL INNOVATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/gcs6amft.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Jumat",
+  "jam": "12:00–14:00",
+  "zona": "(GMT+9)",
+  "judul": "錬金術革命: 新時代の洞察",
+  "latin": "RENKINJUTSU KAKUMEI: SHIN JIDAI NO DŌSATSU",
+  "nama": [
+   "REVOLUSI ALKIMIA: WAWASAN ERA BARU",
+   "ALCHEMY REVOLUTION: NEW ERA INSIGHTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/4518155e-67b2-490a-bda8-3de45d7fd0fa.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Rabu",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "戦士生存技術",
+  "latin": "SENSHI SEIZON GIJUTSU",
+  "nama": [
+   "SENI PERTAHANAN PRAJURIT",
+   "WARRIOR SURVIVAL ARTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/enhanced-30-edited.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Jumat",
+  "jam": "14:00–16:00",
+  "zona": "(GMT+9)",
+  "judul": "妖怪学",
+  "latin": "YŌKAIGAKU",
+  "nama": [
+   "ILMU YŌKAI",
+   "YŌKAIOLOGY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/default-generate-a-picture-a-japanese-ma.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Rabu",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "闇の魔術学",
+  "latin": "YAMI NO MAJUTSUGAKU",
+  "nama": [
+   "ILMU SIHIR GELAP",
+   "DARK SORCERY STUDIES"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/1710317277049.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Jumat",
+  "jam": "12:00–14:00",
+  "zona": "(GMT+9)",
+  "judul": "闇のエネルギー操作",
+  "latin": "YAMI NO ENERUGĪ SŌSA",
+  "nama": [
+   "MANIPULASI ENERGI GELAP",
+   "DARK ENERGY MANIPULATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/2024-03-24-17-05-47.webp"
+ },
+ {
+  "tingkat": 5,
+  "hari": "Sabtu",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "MATA PELAJARAN KHUSUS HARI BERKUNJUNG",
+  "latin": "",
+  "nama": [
+   "[BELUM TERSEDIA]"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei yang Mengikuti Hari Berkunjung",
+  "asrama": "",
+  "gambar": "img/pelajaran/dall-e-2025-02-15-16-47-49-a-magical-japanese-cl.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Senin",
+  "jam": "08:00–10:00",
+  "zona": "(GMT+9)",
+  "judul": "日本魔法の歴史",
+  "latin": "NIHON MAHŌ NO REKISHI",
+  "nama": [
+   "SEJARAH SIHIR JEPANG",
+   "HISTORY OF JAPANESE MAGIC"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710316545607.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Rabu",
+  "jam": "11:00–13:00",
+  "zona": "(GMT+9)",
+  "judul": "呪文の芸術",
+  "latin": "JUMON NO GEIJUTSU",
+  "nama": [
+   "SENI MANTRA",
+   "ART OF INCANTATIONS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "",
+  "asrama": "",
+  "gambar": "img/pelajaran/1710315799861.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Kamis",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "魔法創技",
+  "latin": "MAHŌ SŌGI",
+  "nama": [
+   "TEKNOKREASI SIHIR",
+   "MAGICAL INNOVATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/gcs6amft.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Jumat",
+  "jam": "12:00–14:00",
+  "zona": "(GMT+9)",
+  "judul": "錬金術革命: 新時代の洞察",
+  "latin": "RENKINJUTSU KAKUMEI: SHIN JIDAI NO DŌSATSU",
+  "nama": [
+   "REVOLUSI ALKIMIA: WAWASAN ERA BARU",
+   "ALCHEMY REVOLUTION: NEW ERA INSIGHTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Tsukiyomi",
+  "asrama": "Tsukiyomi",
+  "gambar": "img/pelajaran/4518155e-67b2-490a-bda8-3de45d7fd0fa.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Kamis",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "戦士生存技術",
+  "latin": "SENSHI SEIZON GIJUTSU",
+  "nama": [
+   "SENI PERTAHANAN PRAJURIT",
+   "WARRIOR SURVIVAL ARTS"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/enhanced-30-edited.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Jumat",
+  "jam": "14:00–16:00",
+  "zona": "(GMT+9)",
+  "judul": "妖怪学",
+  "latin": "YŌKAIGAKU",
+  "nama": [
+   "ILMU YŌKAI",
+   "YŌKAIOLOGY"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Kōsei",
+  "asrama": "Kōsei",
+  "gambar": "img/pelajaran/default-generate-a-picture-a-japanese-ma.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Kamis",
+  "jam": "09:00–11:00",
+  "zona": "(GMT+9)",
+  "judul": "闇の魔術学",
+  "latin": "YAMI NO MAJUTSUGAKU",
+  "nama": [
+   "ILMU SIHIR GELAP",
+   "DARK SORCERY STUDIES"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/1710317277049.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Jumat",
+  "jam": "12:00–14:00",
+  "zona": "(GMT+9)",
+  "judul": "闇のエネルギー操作",
+  "latin": "YAMI NO ENERUGĪ SŌSA",
+  "nama": [
+   "MANIPULASI ENERGI GELAP",
+   "DARK ENERGY MANIPULATION"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei Asrama Yamiyo",
+  "asrama": "Yamiyo",
+  "gambar": "img/pelajaran/2024-03-24-17-05-47.webp"
+ },
+ {
+  "tingkat": 6,
+  "hari": "Sabtu",
+  "jam": "07:00–09:00",
+  "zona": "(GMT+9)",
+  "judul": "MATA PELAJARAN KHUSUS HARI BERKUNJUNG",
+  "latin": "",
+  "nama": [
+   "[BELUM TERSEDIA]"
+  ],
+  "plot": "Plotting: 18:00–23:59 (GMT+7)",
+  "khusus": "Khusus gakusei yang Mengikuti Hari Berkunjung",
+  "asrama": "",
+  "gambar": "img/pelajaran/dall-e-2025-02-15-16-47-49-a-magical-japanese-cl.webp"
+ }
+]

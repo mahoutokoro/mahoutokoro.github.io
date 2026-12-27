@@ -1,0 +1,476 @@
+{
+ "orang": [
+  {
+   "nama": "RYOUMEN SHŌ",
+   "kanji": "両面章",
+   "lahir": "1997年8月28日",
+   "id": "2402JM002",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/RyoumeSensei",
+   "foto": "img/staf/ryoumen-sho.webp"
+  },
+  {
+   "nama": "MURAKAMI NAGISA",
+   "kanji": "村上渚",
+   "lahir": "1995年2月15日",
+   "id": "2409JM015",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/MurakamiiSensei",
+   "foto": "img/staf/murakami-nagisa.webp"
+  },
+  {
+   "nama": "KIKUZAWA YŪNE",
+   "kanji": "菊沢佑音",
+   "lahir": "1998年11月8日",
+   "id": "2405JM004",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/kikuzawasenchou",
+   "foto": "img/staf/kikuzawa-yune.webp"
+  },
+  {
+   "nama": "KASHIWAGI KUJŌ",
+   "kanji": "柏木九条",
+   "lahir": "1990年1月17日",
+   "id": "2412JM001",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/KashiwagiSensei",
+   "foto": "img/staf/kashiwagi-kujo.webp"
+  },
+  {
+   "nama": "DŌMOTO REIKEN",
+   "kanji": "堂本霊剣",
+   "lahir": "1998年1月9日",
+   "id": "2402JM001",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/domotosenchou",
+   "foto": "img/staf/domoto-reiken.webp"
+  },
+  {
+   "nama": "KAMŌ YŪME",
+   "kanji": "賀茂夢",
+   "lahir": "1996年1月9日",
+   "id": "2505JM002",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/KammoSensei",
+   "foto": "img/staf/kamo-yume.webp"
+  },
+  {
+   "nama": "HISAKAWA AIREN",
+   "kanji": "久川愛蓮",
+   "lahir": "1998年1月7日",
+   "id": "2405JM009",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/hisakawasensei",
+   "foto": "img/staf/hisakawa-airen.webp"
+  },
+  {
+   "nama": "AIGASAKI SAKURA",
+   "kanji": "愛ヶ咲咲良",
+   "lahir": "1995年6月4日",
+   "id": "2502JM002",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/AigasakiSensei",
+   "foto": "img/staf/aigasaki-sakura.webp"
+  },
+  {
+   "nama": "MINASE KAZUMA",
+   "kanji": "水瀬一真",
+   "lahir": "2002年8月8日",
+   "id": "2607JM002",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/MinaseSensei",
+   "foto": "img/staf/minase-kazuma.webp"
+  },
+  {
+   "nama": "Hazakura Rinka",
+   "kanji": "葉桜 林檎",
+   "lahir": "1998年2月2日",
+   "id": "2606JM007",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/HazaSenchou",
+   "foto": "img/staf/tsukino-sayuri-my4qoh93.webp"
+  },
+  {
+   "nama": "SHIMIZU KEIKO",
+   "kanji": "清水恵子",
+   "lahir": "1998年2月19日",
+   "id": "2607JM004",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/ShimizuuSensei",
+   "foto": "img/staf/shimizu-keiko.webp"
+  },
+  {
+   "nama": "KAGAMI RENJI",
+   "kanji": "鏡蓮司",
+   "lahir": "1995年10月17日",
+   "id": "2606JM003",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/KagamiiSensei",
+   "foto": "img/staf/kagami-renji.webp"
+  },
+  {
+   "nama": "KANEZORA AOHIME",
+   "kanji": "金空青姫",
+   "lahir": "1992年12月20日",
+   "id": "2606JM004",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/KanezoraSensei",
+   "foto": "img/staf/kanezora-aohime.webp"
+  },
+  {
+   "nama": "TSUKISHIRO YORU",
+   "kanji": "月城夜",
+   "lahir": "2004年10月4日",
+   "id": "2606JM008",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/TsukishiSensei",
+   "foto": "img/staf/tsukishiro-yoru.webp"
+  },
+  {
+   "nama": "IGARI NIKA",
+   "kanji": "猪狩仁華",
+   "lahir": "1999年9月9日",
+   "id": "2607JM003",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/IgariSensei",
+   "foto": "img/staf/igari-nika.webp"
+  },
+  {
+   "nama": "KAZEKAMI HIROKA",
+   "kanji": "風神恕花",
+   "lahir": "2002年8月31日",
+   "id": "2606JM005",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/KazekamiSensei",
+   "foto": "img/staf/kazekami-hiroka.webp"
+  },
+  {
+   "nama": "KAGEYOMI HAKUSHIN",
+   "kanji": "影読白神",
+   "lahir": "1995年10月3日",
+   "id": "2607JM001",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/KageyomiSensei",
+   "foto": "img/staf/kageyomi-hakushin.webp"
+  },
+  {
+   "nama": "ICHINOSE HAJIME",
+   "kanji": "一ノ瀬一",
+   "lahir": "2001年9月13日",
+   "id": "2606JM001",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/IchinoseSenchou",
+   "foto": "img/staf/ichinose-hajime.webp"
+  },
+  {
+   "nama": "IGARI KAIEN",
+   "kanji": "猪狩海淵",
+   "lahir": "2002年8月26日",
+   "id": "2606JM002",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/IgariSenchou",
+   "foto": "img/staf/igari-kaien.webp"
+  },
+  {
+   "nama": "SHIMIZU AITO",
+   "kanji": "清水愛翔",
+   "lahir": "1986年10月15日",
+   "id": "2411JM001",
+   "asrama": "KŌSEI",
+   "x": "",
+   "foto": "img/staf/shimizu-aito.webp"
+  },
+  {
+   "nama": "KAZEKAMI TAKAHIRO",
+   "kanji": "風神敬宏",
+   "lahir": "2000年3月3日",
+   "id": "2606JM006",
+   "asrama": "YAMIYO",
+   "x": "https://x.com/KazekamiSenchou",
+   "foto": "img/staf/kazekami-takahiro.webp"
+  },
+  {
+   "nama": "Kondō Satoshi",
+   "kanji": "近藤智",
+   "lahir": "1995年4月26日",
+   "id": "2610JM004",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/KondouSenchou",
+   "foto": "img/staf/nama-baru-my4q3bwf.webp"
+  },
+  {
+   "nama": "Kisaragi Nagi",
+   "kanji": "気更 凪",
+   "lahir": "1999年4月19日",
+   "id": "2610JM001",
+   "asrama": "TSUKIYOMI",
+   "x": "https://x.com/KisaraginSensei",
+   "foto": "img/staf/nama-baru-my4qf76a.webp"
+  },
+  {
+   "nama": "Kisaragi Ritsu",
+   "kanji": "気更律",
+   "lahir": "1995年11月27日",
+   "id": "2610JM003",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/KisaragirSensei",
+   "foto": "img/staf/nama-baru-my4qkga0.webp"
+  },
+  {
+   "nama": "Shijimaya Kyōji",
+   "kanji": "四十万谷 鏡治",
+   "lahir": "1995年11月27日",
+   "id": "2610JM002",
+   "asrama": "KŌSEI",
+   "x": "https://x.com/ShijimayaSensei",
+   "foto": "img/staf/nama-baru-my4qmwfu.webp"
+  }
+ ],
+ "jabatan": [
+  {
+   "kelompok": "Pimpinan",
+   "jabatan": "PRINCIPAL",
+   "tingkat": "",
+   "nama": "RYOUMEN SHŌ",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Tim Kurikulum",
+   "jabatan": "CURRICULUM TEAM",
+   "tingkat": "",
+   "nama": "MURAKAMI NAGISA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Tim Kurikulum",
+   "jabatan": "CURRICULUM TEAM",
+   "tingkat": "",
+   "nama": "KIKUZAWA YŪNE",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Tim Kurikulum",
+   "jabatan": "CURRICULUM TEAM",
+   "tingkat": "",
+   "nama": "RYOUMEN SHŌ",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Asrama",
+   "jabatan": "HEAD OF TSUKIYOMI",
+   "tingkat": "",
+   "nama": "KASHIWAGI KUJŌ",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Asrama",
+   "jabatan": "HEAD OF KŌSEI",
+   "tingkat": "",
+   "nama": "MURAKAMI NAGISA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Asrama",
+   "jabatan": "HEAD OF YAMIYO",
+   "tingkat": "",
+   "nama": "ICHINOSE HAJIME",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pembina Tengu",
+   "jabatan": "MENTOR OF TENGU",
+   "tingkat": "",
+   "nama": "HISAKAWA AIREN",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pembina Tengu",
+   "jabatan": "MENTOR OF TENGU",
+   "tingkat": "",
+   "nama": "AIGASAKI SAKURA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF THE ART OF INCANTATIONS",
+   "tingkat": "",
+   "nama": "MINASE KAZUMA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF MAGIC OF THE FIVE GREAT ELEMENTS",
+   "tingkat": "",
+   "nama": "Kisaragi Nagi",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF HISTORY OF JAPANESE MAGIC",
+   "tingkat": "1–4 Nensei",
+   "nama": "SHIMIZU KEIKO",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF HISTORY OF JAPANESE MAGIC",
+   "tingkat": "5–6 Nensei",
+   "nama": "Shijimaya Kyōji",
+   "catatan": "Belum ada pengajar"
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF ALCHEMY REVOLUTION: NEW ERA INSIGHTS",
+   "tingkat": "",
+   "nama": "KAGAMI RENJI",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF MAGICAL INNOVATION",
+   "tingkat": "",
+   "nama": "KANEZORA AOHIME",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF CELESTIAL MAGIC: NAVIGATING DESTINY",
+   "tingkat": "",
+   "nama": "TSUKISHIRO YORU",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF WARRIOR SURVIVAL ARTS",
+   "tingkat": "",
+   "nama": "Kisaragi Ritsu",
+   "catatan": "Belum ada pengajar"
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF YŌKAIOLOGY",
+   "tingkat": "",
+   "nama": "IGARI NIKA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF DARK SORCERY STUDIES",
+   "tingkat": "",
+   "nama": "KAZEKAMI HIROKA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pengajar",
+   "jabatan": "PROFESSOR OF DARK ENERGY MANIPULATION",
+   "tingkat": "",
+   "nama": "KAGEYOMI HAKUSHIN",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pelatih Ekstrakurikuler",
+   "jabatan": "MASTER OF QUIDDITCH STRATEGY",
+   "tingkat": "",
+   "nama": "MURAKAMI NAGISA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pelatih Ekstrakurikuler",
+   "jabatan": "MASTER OF QUIDDITCH STRATEGY",
+   "tingkat": "",
+   "nama": "KASHIWAGI KUJŌ",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Pelatih Ekstrakurikuler",
+   "jabatan": "MASTER OF COMBAT TRAINING",
+   "tingkat": "",
+   "nama": "Kisaragi Ritsu",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Staf Shiken",
+   "jabatan": "SHIKEN STAFF - EXAM",
+   "tingkat": "",
+   "nama": "MURAKAMI NAGISA",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Staf Shiken",
+   "jabatan": "SHIKEN STAFF - EXAM",
+   "tingkat": "",
+   "nama": "KIKUZAWA YŪNE",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Staf Shiken",
+   "jabatan": "SHIKEN STAFF - EXAM",
+   "tingkat": "",
+   "nama": "DŌMOTO REIKEN",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF ZAIGEN",
+   "tingkat": "",
+   "nama": "KAMŌ YŪME",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF SDP",
+   "tingkat": "",
+   "nama": "RYOUMEN SHŌ",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF COMBAT",
+   "tingkat": "",
+   "nama": "Kisaragi Ritsu",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF QUEST",
+   "tingkat": "",
+   "nama": "ICHINOSE HAJIME",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF HISIN",
+   "tingkat": "",
+   "nama": "IGARI KAIEN",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF EIKEN",
+   "tingkat": "",
+   "nama": "Kondō Satoshi",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF MADŌGU",
+   "tingkat": "",
+   "nama": "Hazakura Rinka",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF SHIZEN SHOUKO",
+   "tingkat": "",
+   "nama": "KANEZORA AOHIME",
+   "catatan": ""
+  },
+  {
+   "kelompok": "Kepala Kantor/Toko",
+   "jabatan": "HEAD OF DOUBUTSU TEIEN",
+   "tingkat": "",
+   "nama": "KAZEKAMI TAKAHIRO",
+   "catatan": ""
+  }
+ ]
+}
